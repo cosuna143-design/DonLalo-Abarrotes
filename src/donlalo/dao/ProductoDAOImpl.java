@@ -47,6 +47,23 @@ public class ProductoDAOImpl implements ProductoDAO {
     }
 
     @Override
+    public Producto buscarPorId(int id) {
+        String sql = "SELECT * FROM productos WHERE id = ?";
+        try (Connection con = ConexionBD.obtener();
+             PreparedStatement ps = con.prepareStatement(sql)) {
+            ps.setInt(1, id);
+            try (ResultSet rs = ps.executeQuery()) {
+                if (rs.next()) {
+                    return mapearFila(rs);
+                }
+            }
+        } catch (SQLException e) {
+            throw new RuntimeException("Error al buscar el producto por id", e);
+        }
+        return null;
+    }
+
+    @Override
     public void eliminarPorNombre(String nombre) {
         String sql = "DELETE FROM productos WHERE nombre = ?";
         try (Connection con = ConexionBD.obtener();

@@ -12,6 +12,7 @@ import java.util.List;
 public interface ProductoDAO {
     void guardar(Producto producto);
     List<Producto> buscarPorNombre(String nombre);
+    Producto buscarPorId(int id);
     void eliminarPorNombre(String nombre);
     void actualizarStock(int productoId, int nuevoStock);
 }
