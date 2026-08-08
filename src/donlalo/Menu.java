@@ -137,7 +137,8 @@ obj.setVisible(true);
     }//GEN-LAST:event_jButton2ActionPerformed
 
     private void jButton3ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton3ActionPerformed
-        javax.swing.JOptionPane.showMessageDialog(this, "El módulo de Inventario todavía está en desarrollo.");
+        Inventario obj = new Inventario();
+        obj.setVisible(true);
     }//GEN-LAST:event_jButton3ActionPerformed
 
     /**
