@@ -34,6 +34,16 @@ public class ProductoDAOFalso implements ProductoDAO {
     }
 
     @Override
+    public Producto buscarPorId(int id) {
+        for (Producto p : productos) {
+            if (p.getId() == id) {
+                return p;
+            }
+        }
+        return null;
+    }
+
+    @Override
     public void eliminarPorNombre(String nombre) {
         productos.removeIf(p -> p.getNombre().equalsIgnoreCase(nombre));
     }
