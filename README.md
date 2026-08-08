@@ -11,8 +11,8 @@ aplicando principios SOLID y buenas prácticas de clean code.
 | Productos  | Funcional      |
 | Ventas     | Funcional      |
 | Clientes   | Funcional      |
+| Reportes   | Funcional      |
 | Inventario | En desarrollo  |
-| Reportes   | En desarrollo  |
 
 ## Arquitectura
 
