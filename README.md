@@ -12,7 +12,7 @@ aplicando principios SOLID y buenas prácticas de clean code.
 | Ventas     | Funcional      |
 | Clientes   | Funcional      |
 | Reportes   | Funcional      |
-| Inventario | En desarrollo  |
+| Inventario | Funcional      |
 
 ## Arquitectura
 
@@ -64,7 +64,6 @@ Para ejecutarlas en NetBeans: clic derecho en el proyecto → Test.
 
 ## Pendientes
 
-- Módulo de Inventario (tabla `movimientos_inventario` ya creada en BD).
-- Módulo de Reportes.
+- Módulo de Reportes: agregar exportar a PDF/Excel (opcional).
 - Mover las credenciales de la base de datos fuera del código fuente
   (por ejemplo, a un archivo `.properties` que no se suba al repositorio).
